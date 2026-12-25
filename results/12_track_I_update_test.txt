@@ -1,0 +1,13 @@
+Changed database context to 'OlistDW_Project'.
+Moment|MonthStart|FreightAmount|ItemSalesAmount|ItemCount|DistinctOrderCount|LastBatchID
+------|----------|-------------|---------------|---------|------------------|-----------
+Before X1|2017-06-01|10.00|110.00|1|1|B3
+Before X1|2017-11-01|30.00|300.00|1|1|B3
+Before X1|2018-02-01|20.00|200.00|1|1|B2
+Moment|MonthStart|FreightAmount|ItemSalesAmount|ItemCount|DistinctOrderCount|LastBatchID
+------|----------|-------------|---------------|---------|------------------|-----------
+After X1|2017-06-01|10.00|110.00|1|1|B3
+After X1|2017-11-01|45.00|300.00|1|1|X1
+After X1|2018-02-01|20.00|200.00|1|1|B2
+Warning: Null value is eliminated by an aggregate or other SET operation.
+Warning: Null value is eliminated by an aggregate or other SET operation.

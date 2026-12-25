@@ -1,0 +1,315 @@
+Category,BandOrder,WeightBand,IsTestData,FreightAmount,ItemSalesAmount,ItemCount,OrderCount,FreightToSalesRatio,AvgFreightPerItem
+agro_industry_and_commerce,1,Up to 0.5 kg,0,965.91,4727.11,57,44,.2043,16.95
+agro_industry_and_commerce,2,0.5 to 2 kg,0,600.11,8690.97,29,21,.0690,20.69
+agro_industry_and_commerce,3,2 to 5 kg,0,1571.30,25275.19,66,61,.0622,23.81
+agro_industry_and_commerce,4,5 to 10 kg,0,1249.39,16071.25,33,33,.0777,37.86
+agro_industry_and_commerce,5,Over 10 kg,0,1250.49,15801.58,21,19,.0791,59.55
+air_conditioning,1,Up to 0.5 kg,0,1019.06,3730.17,66,60,.2732,15.44
+air_conditioning,2,0.5 to 2 kg,0,1158.01,7463.52,68,64,.1552,17.03
+air_conditioning,3,2 to 5 kg,0,1014.27,9122.85,46,38,.1112,22.05
+air_conditioning,4,5 to 10 kg,0,2403.95,23409.47,85,65,.1027,28.28
+air_conditioning,5,Over 10 kg,0,781.38,8248.26,16,15,.0947,48.84
+art,1,Up to 0.5 kg,0,645.02,2413.49,44,43,.2673,14.66
+art,2,0.5 to 2 kg,0,2646.52,13431.76,139,138,.1970,19.04
+art,3,2 to 5 kg,0,208.17,634.20,9,9,.3282,23.13
+art,4,5 to 10 kg,0,309.63,6988.80,4,4,.0443,77.41
+art,5,Over 10 kg,0,18.89,189.05,1,1,.0999,18.89
+arts_and_craftmanship,1,Up to 0.5 kg,0,108.97,197.87,10,9,.5507,10.90
+arts_and_craftmanship,2,0.5 to 2 kg,0,100.84,706.79,7,7,.1427,14.41
+arts_and_craftmanship,3,2 to 5 kg,0,91.60,671.35,6,6,.1364,15.27
+arts_and_craftmanship,4,5 to 10 kg,0,68.72,238.00,1,1,.2887,68.72
+audio,1,Up to 0.5 kg,0,3545.08,24455.88,235,226,.1450,15.09
+audio,2,0.5 to 2 kg,0,1288.95,16280.05,76,71,.0792,16.96
+audio,3,2 to 5 kg,0,19.04,251.90,1,1,.0756,19.04
+audio,4,5 to 10 kg,0,805.61,9425.78,48,48,.0855,16.78
+auto,1,Up to 0.5 kg,0,24236.05,93938.51,1611,1495,.2580,15.04
+auto,2,0.5 to 2 kg,0,23294.43,149052.04,1179,1100,.1563,19.76
+auto,3,2 to 5 kg,0,15328.02,146218.92,597,575,.1048,25.68
+auto,4,5 to 10 kg,0,14413.29,96371.10,539,499,.1496,26.74
+auto,5,Over 10 kg,0,13098.42,92257.82,206,170,.1420,63.58
+baby,0,Unknown weight,0,27.00,1934.00,1,1,.0140,27.00
+baby,1,Up to 0.5 kg,0,16150.70,60459.94,1088,988,.2671,14.84
+baby,2,0.5 to 2 kg,0,16048.57,90895.19,915,889,.1766,17.54
+baby,3,2 to 5 kg,0,6860.82,41711.58,267,258,.1645,25.70
+baby,4,5 to 10 kg,0,10061.46,49891.12,380,360,.2017,26.48
+baby,5,Over 10 kg,0,17010.88,154158.84,320,317,.1103,53.16
+bed_bath_table,0,Unknown weight,0,176.92,949.50,8,6,.1863,22.12
+bed_bath_table,1,Up to 0.5 kg,0,26004.92,60946.18,1812,1485,.4267,14.35
+bed_bath_table,2,0.5 to 2 kg,0,109140.92,504938.44,6475,5549,.2161,16.86
+bed_bath_table,3,2 to 5 kg,0,34135.13,246728.98,1590,1426,.1384,21.47
+bed_bath_table,4,5 to 10 kg,0,20193.74,132765.16,772,726,.1521,26.16
+bed_bath_table,5,Over 10 kg,0,11995.28,76627.51,288,264,.1565,41.65
+books_general_interest,1,Up to 0.5 kg,0,4033.53,17648.63,279,257,.2285,14.46
+books_general_interest,2,0.5 to 2 kg,0,4455.39,25619.32,240,225,.1739,18.56
+books_general_interest,3,2 to 5 kg,0,373.89,1914.30,17,17,.1953,21.99
+books_general_interest,4,5 to 10 kg,0,17.58,119.90,1,1,.1466,17.58
+books_imported,1,Up to 0.5 kg,0,327.78,1699.76,24,21,.1928,13.66
+books_imported,2,0.5 to 2 kg,0,404.30,2719.10,33,30,.1487,12.25
+books_technical,1,Up to 0.5 kg,0,1358.72,3672.37,93,91,.3700,14.61
+books_technical,2,0.5 to 2 kg,0,2245.41,9110.36,140,136,.2465,16.04
+books_technical,3,2 to 5 kg,0,548.79,5749.50,28,28,.0955,19.60
+books_technical,4,5 to 10 kg,0,45.92,170.00,2,2,.2701,22.96
+cds_dvds_musicals,2,0.5 to 2 kg,0,224.99,730.00,14,12,.3082,16.07
+christmas_supplies,1,Up to 0.5 kg,0,892.57,1135.46,62,47,.7861,14.40
+christmas_supplies,2,0.5 to 2 kg,0,901.39,2893.98,43,34,.3115,20.96
+christmas_supplies,3,2 to 5 kg,0,1216.41,3917.80,41,41,.3105,29.67
+christmas_supplies,4,5 to 10 kg,0,19.23,239.80,1,1,.0802,19.23
+christmas_supplies,5,Over 10 kg,0,161.31,550.80,3,3,.2929,53.77
+cine_photo,1,Up to 0.5 kg,0,525.68,2363.44,40,35,.2224,13.14
+cine_photo,2,0.5 to 2 kg,0,479.02,3858.03,23,22,.1242,20.83
+cine_photo,4,5 to 10 kg,0,223.01,453.00,7,7,.4923,31.86
+computers,1,Up to 0.5 kg,0,18.34,34.50,1,1,.5316,18.34
+computers,2,0.5 to 2 kg,0,15.09,1390.00,1,1,.0109,15.09
+computers,3,2 to 5 kg,0,4456.30,146519.75,110,107,.0304,40.51
+computers,4,5 to 10 kg,0,231.65,7849.00,3,3,.0295,77.22
+computers,5,Over 10 kg,0,4944.24,62890.89,84,65,.0786,58.86
+computers_accessories,1,Up to 0.5 kg,0,78693.35,388157.72,4986,4322,.2027,15.78
+computers_accessories,2,0.5 to 2 kg,0,39568.70,310043.68,1923,1545,.1276,20.58
+computers_accessories,3,2 to 5 kg,0,8036.26,91309.53,299,274,.0880,26.88
+computers_accessories,4,5 to 10 kg,0,16027.41,82339.70,400,377,.1946,40.07
+computers_accessories,5,Over 10 kg,0,1480.62,16204.96,24,18,.0914,61.69
+consoles_games,1,Up to 0.5 kg,0,13565.23,68171.72,834,774,.1990,16.27
+consoles_games,2,0.5 to 2 kg,0,4735.82,59946.70,234,224,.0790,20.24
+consoles_games,3,2 to 5 kg,0,356.78,13454.90,10,10,.0265,35.68
+consoles_games,4,5 to 10 kg,0,88.30,2049.89,2,2,.0431,44.15
+consoles_games,5,Over 10 kg,0,182.23,760.80,2,2,.2395,91.12
+construction_tools_construction,1,Up to 0.5 kg,0,3970.45,13120.89,298,225,.3026,13.32
+construction_tools_construction,2,0.5 to 2 kg,0,4642.35,37671.19,273,238,.1232,17.00
+construction_tools_construction,3,2 to 5 kg,0,3705.99,45263.44,168,136,.0819,22.06
+construction_tools_construction,4,5 to 10 kg,0,3288.66,16614.12,102,87,.1979,32.24
+construction_tools_construction,5,Over 10 kg,0,4666.07,29438.85,75,61,.1585,62.21
+construction_tools_lights,1,Up to 0.5 kg,0,1266.98,4270.65,93,59,.2967,13.62
+construction_tools_lights,2,0.5 to 2 kg,0,2311.65,15083.38,125,104,.1533,18.49
+construction_tools_lights,3,2 to 5 kg,0,393.96,2880.29,11,11,.1368,35.81
+construction_tools_lights,4,5 to 10 kg,0,477.58,2584.69,11,10,.1848,43.42
+construction_tools_lights,5,Over 10 kg,0,3039.97,15137.99,61,60,.2008,49.84
+construction_tools_safety,1,Up to 0.5 kg,0,1656.46,13794.66,89,82,.1201,18.61
+construction_tools_safety,2,0.5 to 2 kg,0,1649.31,13956.59,81,66,.1182,20.36
+construction_tools_safety,3,2 to 5 kg,0,261.25,6862.99,9,8,.0381,29.03
+construction_tools_safety,4,5 to 10 kg,0,163.78,4158.98,4,4,.0394,40.95
+cool_stuff,1,Up to 0.5 kg,0,12181.90,67361.93,786,704,.1808,15.50
+cool_stuff,2,0.5 to 2 kg,0,31884.81,239678.29,1715,1679,.1330,18.59
+cool_stuff,3,2 to 5 kg,0,15041.68,124921.98,686,672,.1204,21.93
+cool_stuff,4,5 to 10 kg,0,12140.81,80821.00,319,306,.1502,38.06
+cool_stuff,5,Over 10 kg,0,10036.81,96374.80,205,203,.1041,48.96
+costruction_tools_garden,1,Up to 0.5 kg,0,957.73,1633.84,63,44,.5862,15.20
+costruction_tools_garden,2,0.5 to 2 kg,0,1546.32,6927.01,86,74,.2232,17.98
+costruction_tools_garden,3,2 to 5 kg,0,1400.80,9535.97,53,46,.1469,26.43
+costruction_tools_garden,4,5 to 10 kg,0,900.35,5282.00,24,21,.1705,37.51
+costruction_tools_garden,5,Over 10 kg,0,382.46,1717.46,6,5,.2227,63.74
+costruction_tools_tools,1,Up to 0.5 kg,0,691.04,1213.54,41,38,.5694,16.85
+costruction_tools_tools,2,0.5 to 2 kg,0,891.67,7745.31,46,43,.1151,19.38
+costruction_tools_tools,3,2 to 5 kg,0,447.51,6945.10,16,16,.0644,27.97
+diapers_and_hygiene,1,Up to 0.5 kg,0,240.73,591.00,15,14,.4073,16.05
+diapers_and_hygiene,2,0.5 to 2 kg,0,258.35,590.00,19,8,.4379,13.60
+diapers_and_hygiene,3,2 to 5 kg,0,11.15,45.00,1,1,.2478,11.15
+diapers_and_hygiene,4,5 to 10 kg,0,19.08,139.89,1,1,.1364,19.08
+drinks,1,Up to 0.5 kg,0,2575.24,8193.74,197,175,.3143,13.07
+drinks,2,0.5 to 2 kg,0,1709.55,6601.55,113,89,.2590,15.13
+drinks,3,2 to 5 kg,0,904.88,5945.61,45,19,.1522,20.11
+drinks,4,5 to 10 kg,0,251.60,788.94,6,6,.3189,41.93
+dvds_blu_ray,1,Up to 0.5 kg,0,1002.74,1145.75,49,44,.8752,20.46
+dvds_blu_ray,2,0.5 to 2 kg,0,125.32,1556.89,6,6,.0805,20.89
+dvds_blu_ray,3,2 to 5 kg,0,99.19,1839.95,6,6,.0539,16.53
+electronics,1,Up to 0.5 kg,0,31983.44,71906.58,2100,1950,.4448,15.23
+electronics,2,0.5 to 2 kg,0,7170.17,39733.28,437,393,.1805,16.41
+electronics,3,2 to 5 kg,0,1710.00,9060.06,70,61,.1887,24.43
+electronics,4,5 to 10 kg,0,2761.18,16253.32,87,81,.1699,31.74
+electronics,5,Over 10 kg,0,2042.57,17982.70,34,33,.1136,60.08
+fashio_female_clothing,1,Up to 0.5 kg,0,357.44,1209.04,29,20,.2956,12.33
+fashio_female_clothing,2,0.5 to 2 kg,0,211.33,1371.00,15,15,.1541,14.09
+fashion_bags_accessories,1,Up to 0.5 kg,0,26669.90,126850.53,1789,1638,.2102,14.91
+fashion_bags_accessories,2,0.5 to 2 kg,0,2315.99,14511.35,132,128,.1596,17.55
+fashion_bags_accessories,3,2 to 5 kg,0,894.20,5464.13,42,40,.1636,21.29
+fashion_bags_accessories,4,5 to 10 kg,0,123.00,904.88,6,6,.1359,20.50
+fashion_bags_accessories,5,Over 10 kg,0,417.41,1214.30,7,7,.3437,59.63
+fashion_childrens_clothes,1,Up to 0.5 kg,0,64.20,409.95,6,6,.1566,10.70
+fashion_childrens_clothes,2,0.5 to 2 kg,0,14.52,110.00,1,1,.1320,14.52
+fashion_male_clothing,1,Up to 0.5 kg,0,752.29,3296.09,53,45,.2282,14.19
+fashion_male_clothing,2,0.5 to 2 kg,0,1299.37,7131.34,71,60,.1822,18.30
+fashion_shoes,1,Up to 0.5 kg,0,1290.95,2799.89,84,73,.4611,15.37
+fashion_shoes,2,0.5 to 2 kg,0,3346.34,18434.28,165,154,.1815,20.28
+fashion_shoes,3,2 to 5 kg,0,165.12,1737.30,7,7,.0950,23.59
+fashion_sport,1,Up to 0.5 kg,0,391.06,1482.72,26,23,.2637,15.04
+fashion_sport,2,0.5 to 2 kg,0,171.97,611.80,3,3,.2811,57.32
+fashion_underwear_beach,1,Up to 0.5 kg,0,1708.41,8554.25,117,107,.1997,14.60
+fashion_underwear_beach,2,0.5 to 2 kg,0,127.95,689.70,9,9,.1855,14.22
+fashion_underwear_beach,3,2 to 5 kg,0,17.71,62.00,1,1,.2856,17.71
+fixed_telephony,1,Up to 0.5 kg,0,2434.72,9098.14,162,139,.2676,15.03
+fixed_telephony,2,0.5 to 2 kg,0,1507.43,35726.43,74,55,.0422,20.37
+fixed_telephony,3,2 to 5 kg,0,412.39,8490.76,13,12,.0486,31.72
+fixed_telephony,4,5 to 10 kg,0,77.22,1295.00,1,1,.0596,77.22
+flowers,1,Up to 0.5 kg,0,73.32,248.29,6,6,.2953,12.22
+flowers,2,0.5 to 2 kg,0,315.73,730.55,20,18,.4322,15.79
+flowers,4,5 to 10 kg,0,99.82,131.20,7,5,.7608,14.26
+food,1,Up to 0.5 kg,0,3698.01,13620.10,294,259,.2715,12.58
+food,2,0.5 to 2 kg,0,2646.88,10999.28,177,157,.2406,14.95
+food,3,2 to 5 kg,0,682.73,3812.87,26,25,.1791,26.26
+food,4,5 to 10 kg,0,19.58,219.00,1,1,.0894,19.58
+food_drink,1,Up to 0.5 kg,0,1388.22,3404.59,90,71,.4077,15.42
+food_drink,2,0.5 to 2 kg,0,2699.04,8930.82,164,137,.3022,16.46
+food_drink,3,2 to 5 kg,0,116.55,826.80,8,8,.1410,14.57
+food_drink,4,5 to 10 kg,0,102.86,725.79,3,3,.1417,34.29
+food_drink,5,Over 10 kg,0,88.22,1054.88,4,4,.0836,22.06
+furniture_bedroom,1,Up to 0.5 kg,0,143.01,385.20,11,10,.3713,13.00
+furniture_bedroom,2,0.5 to 2 kg,0,138.29,479.59,5,5,.2884,27.66
+furniture_bedroom,4,5 to 10 kg,0,730.19,3421.76,20,19,.2134,36.51
+furniture_bedroom,5,Over 10 kg,0,3315.93,14765.25,67,56,.2246,49.49
+furniture_decor,1,Up to 0.5 kg,0,18178.15,49340.47,1276,1014,.3684,14.25
+furniture_decor,2,0.5 to 2 kg,0,65898.81,265597.59,3875,2844,.2481,17.01
+furniture_decor,3,2 to 5 kg,0,37931.05,196273.21,1857,1559,.1933,20.43
+furniture_decor,4,5 to 10 kg,0,19365.58,93695.00,609,523,.2067,31.80
+furniture_decor,5,Over 10 kg,0,26553.80,101330.90,478,418,.2621,55.55
+furniture_living_room,1,Up to 0.5 kg,0,41.27,80.00,3,3,.5159,13.76
+furniture_living_room,2,0.5 to 2 kg,0,835.72,2139.36,44,36,.3906,18.99
+furniture_living_room,3,2 to 5 kg,0,2678.71,9960.10,114,102,.2689,23.50
+furniture_living_room,4,5 to 10 kg,0,8339.04,29742.20,252,205,.2804,33.09
+furniture_living_room,5,Over 10 kg,0,5799.63,25429.04,82,70,.2281,70.73
+furniture_mattress_and_upholstery,2,0.5 to 2 kg,0,985.21,2358.00,24,24,.4178,41.05
+furniture_mattress_and_upholstery,3,2 to 5 kg,0,9.33,249.00,1,1,.0375,9.33
+furniture_mattress_and_upholstery,4,5 to 10 kg,0,142.96,259.50,3,3,.5509,47.65
+furniture_mattress_and_upholstery,5,Over 10 kg,0,443.87,1456.88,9,9,.3047,49.32
+garden_tools,1,Up to 0.5 kg,0,6690.20,23429.47,438,334,.2855,15.27
+garden_tools,2,0.5 to 2 kg,0,47818.09,183570.47,2694,2081,.2605,17.75
+garden_tools,3,2 to 5 kg,0,7317.89,63225.63,288,268,.1157,25.41
+garden_tools,4,5 to 10 kg,0,29457.80,143870.65,746,680,.2048,39.49
+garden_tools,5,Over 10 kg,0,5469.54,55039.18,97,91,.0994,56.39
+health_beauty,1,Up to 0.5 kg,0,83512.54,490916.19,5351,4798,.1701,15.61
+health_beauty,2,0.5 to 2 kg,0,65575.41,531181.43,3309,3113,.1235,19.82
+health_beauty,3,2 to 5 kg,0,10962.30,74062.98,507,484,.1480,21.62
+health_beauty,4,5 to 10 kg,0,4119.80,52642.91,136,133,.0783,30.29
+health_beauty,5,Over 10 kg,0,14213.85,80753.99,119,114,.1760,119.44
+home_appliances,1,Up to 0.5 kg,0,6413.50,27517.06,417,415,.2331,15.38
+home_appliances,2,0.5 to 2 kg,0,3573.91,11942.28,214,209,.2993,16.70
+home_appliances,3,2 to 5 kg,0,1279.59,10852.60,41,41,.1179,31.21
+home_appliances,4,5 to 10 kg,0,958.85,9197.68,37,37,.1042,25.91
+home_appliances,5,Over 10 kg,0,2243.45,19322.86,45,45,.1161,49.85
+home_appliances_2,1,Up to 0.5 kg,0,269.65,1539.61,16,16,.1751,16.85
+home_appliances_2,2,0.5 to 2 kg,0,311.41,689.49,18,15,.4517,17.30
+home_appliances_2,3,2 to 5 kg,0,951.78,9951.87,36,35,.0956,26.44
+home_appliances_2,4,5 to 10 kg,0,3157.52,31216.23,69,69,.1011,45.76
+home_appliances_2,5,Over 10 kg,0,5564.21,64556.75,92,92,.0862,60.48
+home_comfort_2,1,Up to 0.5 kg,0,9.34,34.99,1,1,.2669,9.34
+home_comfort_2,2,0.5 to 2 kg,0,383.28,505.29,28,22,.7585,13.69
+home_comfort_2,3,2 to 5 kg,0,17.69,219.99,1,1,.0804,17.69
+home_confort,1,Up to 0.5 kg,0,194.68,822.99,16,13,.2366,12.17
+home_confort,2,0.5 to 2 kg,0,4235.85,24007.47,263,241,.1764,16.11
+home_confort,3,2 to 5 kg,0,1595.86,12116.14,74,67,.1317,21.57
+home_confort,4,5 to 10 kg,0,1561.83,16108.20,59,58,.0970,26.47
+home_confort,5,Over 10 kg,0,841.55,4953.65,17,14,.1699,49.50
+home_construction,1,Up to 0.5 kg,0,1722.53,6721.20,105,77,.2563,16.41
+home_construction,2,0.5 to 2 kg,0,5571.71,34197.83,325,258,.1629,17.14
+home_construction,3,2 to 5 kg,0,1910.58,11433.47,68,64,.1671,28.10
+home_construction,4,5 to 10 kg,0,2008.17,14237.57,51,49,.1410,39.38
+home_construction,5,Over 10 kg,0,2401.81,14817.50,47,40,.1621,51.10
+housewares,1,Up to 0.5 kg,0,23682.23,54149.33,1697,1419,.4374,13.96
+housewares,2,0.5 to 2 kg,0,43955.00,174495.56,2567,2134,.2519,17.12
+housewares,3,2 to 5 kg,0,22348.81,125125.36,1032,913,.1786,21.66
+housewares,4,5 to 10 kg,0,24766.46,116572.33,902,798,.2125,27.46
+housewares,5,Over 10 kg,0,28676.63,143999.04,585,532,.1991,49.02
+industry_commerce_and_business,1,Up to 0.5 kg,0,419.74,4500.58,19,17,.0933,22.09
+industry_commerce_and_business,2,0.5 to 2 kg,0,940.34,5737.99,56,49,.1639,16.79
+industry_commerce_and_business,3,2 to 5 kg,0,634.23,3768.59,28,27,.1683,22.65
+industry_commerce_and_business,4,5 to 10 kg,0,3118.51,10265.76,93,77,.3038,33.53
+industry_commerce_and_business,5,Over 10 kg,0,2393.75,13866.29,65,62,.1726,36.83
+kitchen_dining_laundry_garden_furniture,1,Up to 0.5 kg,0,27.75,96.00,2,2,.2891,13.88
+kitchen_dining_laundry_garden_furniture,2,0.5 to 2 kg,0,2067.04,5847.16,94,87,.3535,21.99
+kitchen_dining_laundry_garden_furniture,3,2 to 5 kg,0,575.41,2979.99,26,22,.1931,22.13
+kitchen_dining_laundry_garden_furniture,4,5 to 10 kg,0,1455.27,6843.79,44,40,.2126,33.07
+kitchen_dining_laundry_garden_furniture,5,Over 10 kg,0,7415.52,29765.04,108,90,.2491,68.66
+la_cuisine,1,Up to 0.5 kg,0,10.81,24.00,1,1,.4504,10.81
+la_cuisine,2,0.5 to 2 kg,0,56.57,491.00,4,4,.1152,14.14
+la_cuisine,3,2 to 5 kg,0,150.22,783.99,6,5,.1916,25.04
+la_cuisine,4,5 to 10 kg,0,78.25,367.00,2,2,.2132,39.13
+la_cuisine,5,Over 10 kg,0,37.70,389.00,1,1,.0969,37.70
+luggage_accessories,1,Up to 0.5 kg,0,2610.06,11250.85,165,149,.2320,15.82
+luggage_accessories,2,0.5 to 2 kg,0,10111.38,50839.85,533,512,.1989,18.97
+luggage_accessories,3,2 to 5 kg,0,1462.08,10851.59,53,52,.1347,27.59
+luggage_accessories,4,5 to 10 kg,0,895.61,5824.10,27,26,.1538,33.17
+luggage_accessories,5,Over 10 kg,0,14997.36,59935.24,299,280,.2502,50.16
+market_place,1,Up to 0.5 kg,0,2206.61,8034.75,149,137,.2746,14.81
+market_place,2,0.5 to 2 kg,0,1906.70,11233.46,110,100,.1697,17.33
+market_place,3,2 to 5 kg,0,552.17,4211.02,25,24,.1311,22.09
+market_place,4,5 to 10 kg,0,256.71,1218.25,8,8,.2107,32.09
+market_place,5,Over 10 kg,0,169.76,2183.00,2,2,.0778,84.88
+music,1,Up to 0.5 kg,0,268.80,683.11,18,18,.3935,14.93
+music,2,0.5 to 2 kg,0,249.14,3085.27,14,14,.0808,17.80
+music,4,5 to 10 kg,0,172.57,2265.97,6,6,.0762,28.76
+musical_instruments,1,Up to 0.5 kg,0,3471.07,16376.93,199,185,.2119,17.44
+musical_instruments,2,0.5 to 2 kg,0,4384.09,50172.23,227,212,.0874,19.31
+musical_instruments,3,2 to 5 kg,0,2378.68,38247.01,76,75,.0622,31.30
+musical_instruments,4,5 to 10 kg,0,3636.54,29074.85,102,98,.1251,35.65
+musical_instruments,5,Over 10 kg,0,4001.00,50444.72,47,46,.0793,85.13
+office_furniture,1,Up to 0.5 kg,0,54.21,229.99,1,1,.2357,54.21
+office_furniture,2,0.5 to 2 kg,0,260.96,695.80,16,13,.3751,16.31
+office_furniture,3,2 to 5 kg,0,2675.45,14437.43,120,103,.1853,22.30
+office_furniture,4,5 to 10 kg,0,19040.88,76013.82,562,424,.2505,33.88
+office_furniture,5,Over 10 kg,0,44738.88,175476.39,963,716,.2550,46.46
+party_supplies,1,Up to 0.5 kg,0,242.68,626.69,17,14,.3872,14.28
+party_supplies,2,0.5 to 2 kg,0,286.92,1751.60,13,13,.1638,22.07
+party_supplies,3,2 to 5 kg,0,256.60,1867.90,11,10,.1374,23.33
+party_supplies,5,Over 10 kg,0,33.99,219.00,1,1,.1552,33.99
+pc_gamer,2,0.5 to 2 kg,0,39.01,657.00,3,2,.0594,13.00
+pc_gamer,3,2 to 5 kg,0,84.14,649.95,5,5,.1295,16.83
+perfumery,1,Up to 0.5 kg,0,35944.20,241423.60,2458,2251,.1489,14.62
+perfumery,2,0.5 to 2 kg,0,15066.23,127513.80,799,771,.1182,18.86
+perfumery,3,2 to 5 kg,0,769.49,8042.05,31,30,.0957,24.82
+perfumery,4,5 to 10 kg,0,662.18,7308.20,21,21,.0906,31.53
+perfumery,5,Over 10 kg,0,98.78,1027.90,2,2,.0961,49.39
+pet_shop,1,Up to 0.5 kg,0,9846.99,51304.43,665,538,.1919,14.81
+pet_shop,2,0.5 to 2 kg,0,12731.86,72456.73,721,684,.1757,17.66
+pet_shop,3,2 to 5 kg,0,3583.70,25022.81,142,132,.1432,25.24
+pet_shop,4,5 to 10 kg,0,5865.92,30673.40,250,229,.1912,23.46
+pet_shop,5,Over 10 kg,0,6803.91,31548.59,142,126,.2157,47.91
+portateis_cozinha_e_preparadores_de_alimentos,2,0.5 to 2 kg,0,138.13,358.83,10,9,.3849,13.81
+portateis_cozinha_e_preparadores_de_alimentos,4,5 to 10 kg,0,128.58,3057.00,3,3,.0421,42.86
+portateis_cozinha_e_preparadores_de_alimentos,5,Over 10 kg,0,27.71,517.80,1,1,.0535,27.71
+security_and_services,1,Up to 0.5 kg,0,15.45,100.00,1,1,.1545,15.45
+security_and_services,2,0.5 to 2 kg,0,25.77,183.29,1,1,.1406,25.77
+signaling_and_security,1,Up to 0.5 kg,0,1621.79,7782.58,96,62,.2084,16.89
+signaling_and_security,2,0.5 to 2 kg,0,788.68,4254.18,46,38,.1854,17.15
+signaling_and_security,3,2 to 5 kg,0,294.06,1549.50,13,11,.1898,22.62
+signaling_and_security,4,5 to 10 kg,0,327.56,954.00,9,5,.3434,36.40
+signaling_and_security,5,Over 10 kg,0,3445.45,6774.79,33,23,.5086,104.41
+small_appliances,1,Up to 0.5 kg,0,2953.68,9883.37,205,174,.2989,14.41
+small_appliances,2,0.5 to 2 kg,0,4810.96,44704.93,249,236,.1076,19.32
+small_appliances,3,2 to 5 kg,0,2239.11,37851.64,95,93,.0592,23.57
+small_appliances,4,5 to 10 kg,0,1654.30,33717.88,41,41,.0491,40.35
+small_appliances,5,Over 10 kg,0,3696.30,56596.30,68,67,.0653,54.36
+small_appliances_home_oven_and_coffee,1,Up to 0.5 kg,0,271.01,799.19,18,18,.3391,15.06
+small_appliances_home_oven_and_coffee,2,0.5 to 2 kg,0,350.77,7564.40,16,16,.0464,21.92
+small_appliances_home_oven_and_coffee,3,2 to 5 kg,0,160.41,4187.98,5,5,.0383,32.08
+small_appliances_home_oven_and_coffee,4,5 to 10 kg,0,1662.55,31126.99,29,29,.0534,57.33
+small_appliances_home_oven_and_coffee,5,Over 10 kg,0,211.60,2911.00,5,5,.0727,42.32
+sports_leisure,1,Up to 0.5 kg,0,55337.95,258266.51,3657,3175,.2143,15.13
+sports_leisure,2,0.5 to 2 kg,0,54311.94,313707.60,2930,2693,.1731,18.54
+sports_leisure,3,2 to 5 kg,0,29386.14,199070.48,1233,1147,.1476,23.83
+sports_leisure,4,5 to 10 kg,0,12671.39,93874.73,412,378,.1350,30.76
+sports_leisure,5,Over 10 kg,0,12885.05,87921.08,182,168,.1466,70.80
+stationery,1,Up to 0.5 kg,0,11008.27,46884.70,793,692,.2348,13.88
+stationery,2,0.5 to 2 kg,0,14501.37,79851.54,801,750,.1816,18.10
+stationery,3,2 to 5 kg,0,3842.72,17034.33,172,168,.2256,22.34
+stationery,4,5 to 10 kg,0,14681.44,69907.80,643,622,.2100,22.83
+stationery,5,Over 10 kg,0,1752.56,10110.32,57,57,.1733,30.75
+tablets_printing_image,1,Up to 0.5 kg,0,1137.97,6202.45,79,75,.1835,14.40
+tablets_printing_image,2,0.5 to 2 kg,0,88.23,1325.96,4,4,.0665,22.06
+telephony,1,Up to 0.5 kg,0,63808.24,256782.35,4182,3885,.2485,15.26
+telephony,2,0.5 to 2 kg,0,5293.96,51619.60,232,194,.1026,22.82
+telephony,3,2 to 5 kg,0,9.61,179.99,1,1,.0534,9.61
+telephony,4,5 to 10 kg,0,124.62,1050.00,7,6,.1187,17.80
+toys,1,Up to 0.5 kg,0,20623.83,81736.03,1399,1296,.2523,14.74
+toys,2,0.5 to 2 kg,0,30323.19,220280.92,1731,1664,.1377,17.52
+toys,3,2 to 5 kg,0,9849.35,76990.89,445,428,.1279,22.13
+toys,4,5 to 10 kg,0,8653.66,51871.46,331,322,.1668,26.14
+toys,5,Over 10 kg,0,6624.99,36300.68,100,100,.1825,66.25
+Unknown,0,Unknown weight,0,248.24,563.00,17,15,.4409,14.60
+Unknown,1,Up to 0.5 kg,0,12637.49,72661.98,882,788,.1739,14.33
+Unknown,2,0.5 to 2 kg,0,6918.92,44423.51,393,360,.1557,17.61
+Unknown,3,2 to 5 kg,0,2930.18,18593.58,118,109,.1576,24.83
+Unknown,4,5 to 10 kg,0,1536.22,16900.19,60,58,.0909,25.60
+Unknown,5,Over 10 kg,0,2755.49,17518.48,65,62,.1573,42.39
+watches_gifts,1,Up to 0.5 kg,0,72178.92,748801.01,4369,4127,.0964,16.52
+watches_gifts,2,0.5 to 2 kg,0,21076.37,361069.72,1228,1124,.0584,17.16
+watches_gifts,3,2 to 5 kg,0,4595.09,50485.51,245,240,.0910,18.76
+watches_gifts,4,5 to 10 kg,0,115.15,1789.70,6,6,.0643,19.19
+watches_gifts,5,Over 10 kg,0,107.97,1319.97,7,7,.0818,15.42

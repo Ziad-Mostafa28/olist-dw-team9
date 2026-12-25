@@ -1,0 +1,26 @@
+BatchID,RecordType,SourceKey,Operation,ChangeSeq,EffectiveTime,KeyValues
+B1,category_label,lab_training,insert,1,NULL,label=Traning
+B1,customer,LAB_CUST_01,insert,1,NULL,unique_id=LAB_CUSTOMER_01; sao paulo/SP
+B1,order,LAB_ORDER_01,insert,1,2017-06-10 10:00:00,status=delivered
+B1,order_item,LAB_ORDER_01|1,insert,1,NULL,price=100.00; freight=10.00; product=LAB_PRODUCT_01
+B1,payment,LAB_ORDER_01|1,insert,1,NULL,type=credit_card; value=110.00
+B1,product,LAB_PRODUCT_01,insert,1,NULL,category=lab_training; weight_g=1000
+B1,review,LAB_REVIEW_01|LAB_ORDER_01,insert,1,2017-06-16 10:00:00,score=4
+B1,seller,LAB_SELLER_01,insert,1,2017-01-01 00:00:00,sao paulo/SP; original_state=SP
+B2,category_label,lab_training,update,1,NULL,label=Training
+B2,customer,LAB_CUST_02,insert,1,NULL,unique_id=LAB_CUSTOMER_01; sao paulo/SP
+B2,order,LAB_ORDER_02,insert,1,2018-02-10 10:00:00,status=delivered
+B2,order_item,LAB_ORDER_02|1,insert,1,NULL,price=200.00; freight=20.00; product=LAB_PRODUCT_02
+B2,payment,LAB_ORDER_02|1,insert,1,NULL,type=credit_card; value=220.00
+B2,product,LAB_PRODUCT_02,insert,1,NULL,category=lab_training; weight_g=2000
+B2,review,LAB_REVIEW_02|LAB_ORDER_02,insert,1,2018-02-16 10:00:00,score=2
+B2,seller,LAB_SELLER_01,update,1,2018-01-01 00:00:00,rio de janeiro/RJ; original_state=RJ
+B3,customer,LAB_CUST_03,insert,1,NULL,unique_id=LAB_CUSTOMER_01; sao paulo/SP
+B3,order,LAB_ORDER_03,insert,1,2017-11-10 10:00:00,status=delivered
+B3,order_item,LAB_ORDER_01|1,update,1,NULL,price=110.00; freight=10.00; product=LAB_PRODUCT_01
+B3,order_item,LAB_ORDER_03|1,insert,1,NULL,price=300.00; freight=30.00; product=LAB_PRODUCT_01
+B3,payment,LAB_ORDER_01|1,update,1,NULL,type=credit_card; value=120.00
+B3,payment,LAB_ORDER_03|1,insert,1,NULL,type=credit_card; value=330.00
+B3,review,LAB_REVIEW_03|LAB_ORDER_03,insert,1,2017-11-16 10:00:00,score=5
+X1,order_item,LAB_ORDER_03|1,update,1,NULL,price=300.00; freight=45.00; product=LAB_PRODUCT_01
+X1,payment,LAB_ORDER_03|1,update,1,NULL,type=credit_card; value=345.00

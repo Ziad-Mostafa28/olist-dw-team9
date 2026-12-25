@@ -1,0 +1,10 @@
+RunID,BatchID,AttemptNo,Status,FactInserted,FactUpdated,RowsRejected,Message
+1,B1,1,Succeeded,49557,0,0,NULL
+2,B2,1,Failed,0,0,NULL,Simulated failure before commit.
+3,B2,2,Succeeded,46220,0,0,NULL
+4,B3,1,Succeeded,14106,1,0,NULL
+5,B3,2,Skipped,0,0,0,Already processed: safe no-op
+6,B3,3,Succeeded,0,0,0,Forced replay
+7,X1,1,Succeeded,0,1,0,NULL
+8,X1,2,Skipped,0,0,0,Already processed: safe no-op
+9,X1,3,Succeeded,0,0,0,Forced replay

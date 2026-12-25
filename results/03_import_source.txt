@@ -1,0 +1,10 @@
+SourceTable|ImportedRows
+-----------|------------
+customers|99441
+orders|99441
+order_items|112650
+products|32951
+sellers|3095
+order_payments|103886
+order_reviews|99224
+category_translation|71

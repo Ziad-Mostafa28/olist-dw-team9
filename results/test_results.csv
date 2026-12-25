@@ -1,0 +1,144 @@
+Stage,TestName,Expected,Actual,Result
+B1,LAB FactSales rows,1,1,PASS
+B1,LAB sales (BRL),100.00,100.00,PASS
+B1,LAB freight (BRL),10.00,10.00,PASS
+B1,LAB seller versions,1,1,PASS
+B1,LAB payments (BRL),110.00,110.00,PASS
+B1,LAB FactFreightMonth sales,100.00,100.00,PASS
+B1,LAB FactFreightMonth freight,10.00,10.00,PASS
+B1,LAB FactFreightMonth items,1,1,PASS
+B1,Real data: source delivered items = FactSales rows,49556,49556,PASS
+B1,Real data: source sales = FactSales sales,5962902.01,5962902.01,PASS
+B1,Real data: source freight = FactSales freight,960789.36,960789.36,PASS
+B1,Real data: FactFreightMonth freight = FactSales freight,960789.36,960789.36,PASS
+B1,Real data: FactFreightMonth items = FactSales rows,49556,49556,PASS
+B1,Duplicate source pairs in FactSales,0,0,PASS
+B1,Orphan fact rows,0,0,PASS
+B1,Fact rows using an unknown member,0,0,PASS
+B1,Sellers without exactly one current row,0,0,PASS
+B1,Overlapping seller periods,0,0,PASS
+B1,Facts linked to a seller version not valid at purchase,0,0,PASS
+B1,Categories where star and snowflake disagree,0,0,PASS
+B2 failed attempt,FactSales rows unchanged after rollback,49557,49557,PASS
+B2 failed attempt,No B2 rows left in staging,0,0,PASS
+B2,LAB FactSales rows,2,2,PASS
+B2,LAB sales (BRL),300.00,300.00,PASS
+B2,LAB freight (BRL),30.00,30.00,PASS
+B2,LAB seller versions,2,2,PASS
+B2,LAB payments (BRL),330.00,330.00,PASS
+B2,LAB FactFreightMonth sales,300.00,300.00,PASS
+B2,LAB FactFreightMonth freight,30.00,30.00,PASS
+B2,LAB FactFreightMonth items,2,2,PASS
+B2,Real data: source delivered items = FactSales rows,95775,95775,PASS
+B2,Real data: source sales = FactSales sales,11474497.03,11474497.03,PASS
+B2,Real data: source freight = FactSales freight,1889914.18,1889914.18,PASS
+B2,Real data: FactFreightMonth freight = FactSales freight,1889914.18,1889914.18,PASS
+B2,Real data: FactFreightMonth items = FactSales rows,95775,95775,PASS
+B2,Duplicate source pairs in FactSales,0,0,PASS
+B2,Orphan fact rows,0,0,PASS
+B2,Fact rows using an unknown member,0,0,PASS
+B2,Sellers without exactly one current row,0,0,PASS
+B2,Overlapping seller periods,0,0,PASS
+B2,Facts linked to a seller version not valid at purchase,0,0,PASS
+B2,Categories where star and snowflake disagree,0,0,PASS
+B2,Type 1: ProductKey preserved,17274,17274,PASS
+B2,Type 1: star label corrected,Training,Training,PASS
+B2,Type 1: snowflake label corrected,Training,Training,PASS
+B2,Type 0: versions that keep original state SP,2,2,PASS
+B2,Type 0: ignored attempt logged,1,1,PASS
+B2,Type 2: old fact keeps its SellerKey,1785,1785,PASS
+B2,Type 2: Feb 2018 order uses the RJ version,RJ,RJ,PASS
+B3,LAB FactSales rows,3,3,PASS
+B3,LAB sales (BRL),610.00,610.00,PASS
+B3,LAB freight (BRL),60.00,60.00,PASS
+B3,LAB seller versions,2,2,PASS
+B3,LAB payments (BRL),670.00,670.00,PASS
+B3,LAB FactFreightMonth sales,610.00,610.00,PASS
+B3,LAB FactFreightMonth freight,60.00,60.00,PASS
+B3,LAB FactFreightMonth items,3,3,PASS
+B3,Real data: source delivered items = FactSales rows,109880,109880,PASS
+B3,Real data: source sales = FactSales sales,13181027.13,13181027.13,PASS
+B3,Real data: source freight = FactSales freight,2196782.78,2196782.78,PASS
+B3,Real data: FactFreightMonth freight = FactSales freight,2196782.78,2196782.78,PASS
+B3,Real data: FactFreightMonth items = FactSales rows,109880,109880,PASS
+B3,Duplicate source pairs in FactSales,0,0,PASS
+B3,Orphan fact rows,0,0,PASS
+B3,Fact rows using an unknown member,0,0,PASS
+B3,Sellers without exactly one current row,0,0,PASS
+B3,Overlapping seller periods,0,0,PASS
+B3,Facts linked to a seller version not valid at purchase,0,0,PASS
+B3,Categories where star and snowflake disagree,0,0,PASS
+B3,Late Nov 2017 order uses the SP version,SP,SP,PASS
+B3,LAB sales by purchase-time state: SP,410.00,410.00,PASS
+B3,LAB sales by purchase-time state: RJ,200.00,200.00,PASS
+Replay B3,LAB FactSales rows,3,3,PASS
+Replay B3,LAB sales (BRL),610.00,610.00,PASS
+Replay B3,LAB freight (BRL),60.00,60.00,PASS
+Replay B3,LAB seller versions,2,2,PASS
+Replay B3,LAB payments (BRL),670.00,670.00,PASS
+Replay B3,LAB FactFreightMonth sales,610.00,610.00,PASS
+Replay B3,LAB FactFreightMonth freight,60.00,60.00,PASS
+Replay B3,LAB FactFreightMonth items,3,3,PASS
+Replay B3,Real data: source delivered items = FactSales rows,109880,109880,PASS
+Replay B3,Real data: source sales = FactSales sales,13181027.13,13181027.13,PASS
+Replay B3,Real data: source freight = FactSales freight,2196782.78,2196782.78,PASS
+Replay B3,Real data: FactFreightMonth freight = FactSales freight,2196782.78,2196782.78,PASS
+Replay B3,Real data: FactFreightMonth items = FactSales rows,109880,109880,PASS
+Replay B3,Duplicate source pairs in FactSales,0,0,PASS
+Replay B3,Orphan fact rows,0,0,PASS
+Replay B3,Fact rows using an unknown member,0,0,PASS
+Replay B3,Sellers without exactly one current row,0,0,PASS
+Replay B3,Overlapping seller periods,0,0,PASS
+Replay B3,Facts linked to a seller version not valid at purchase,0,0,PASS
+Replay B3,Categories where star and snowflake disagree,0,0,PASS
+Replay B3,All FactSales rows unchanged,109883,109883,PASS
+Replay B3,All sales unchanged,13181637.13,13181637.13,PASS
+Replay B3,All freight unchanged,2196842.78,2196842.78,PASS
+Replay B3,All seller versions unchanged,3071,3071,PASS
+Replay B3,FactFreightMonth rows unchanged,95702,95702,PASS
+X1,LAB FactSales rows,3,3,PASS
+X1,LAB sales (BRL),610.00,610.00,PASS
+X1,LAB freight (BRL),75.00,75.00,PASS
+X1,LAB seller versions,2,2,PASS
+X1,LAB payments (BRL),685.00,685.00,PASS
+X1,LAB FactFreightMonth sales,610.00,610.00,PASS
+X1,LAB FactFreightMonth freight,75.00,75.00,PASS
+X1,LAB FactFreightMonth items,3,3,PASS
+X1,Real data: source delivered items = FactSales rows,109880,109880,PASS
+X1,Real data: source sales = FactSales sales,13181027.13,13181027.13,PASS
+X1,Real data: source freight = FactSales freight,2196782.78,2196782.78,PASS
+X1,Real data: FactFreightMonth freight = FactSales freight,2196782.78,2196782.78,PASS
+X1,Real data: FactFreightMonth items = FactSales rows,109880,109880,PASS
+X1,Duplicate source pairs in FactSales,0,0,PASS
+X1,Orphan fact rows,0,0,PASS
+X1,Fact rows using an unknown member,0,0,PASS
+X1,Sellers without exactly one current row,0,0,PASS
+X1,Overlapping seller periods,0,0,PASS
+X1,Facts linked to a seller version not valid at purchase,0,0,PASS
+X1,Categories where star and snowflake disagree,0,0,PASS
+X1,November 2017 LAB freight (30 + 15),45.00,45.00,PASS
+X1,November 2017 LAB sales unchanged,300.00,300.00,PASS
+X1,November 2017 LAB items unchanged,1,1,PASS
+Replay X1,LAB FactSales rows,3,3,PASS
+Replay X1,LAB sales (BRL),610.00,610.00,PASS
+Replay X1,LAB freight (BRL),75.00,75.00,PASS
+Replay X1,LAB seller versions,2,2,PASS
+Replay X1,LAB payments (BRL),685.00,685.00,PASS
+Replay X1,LAB FactFreightMonth sales,610.00,610.00,PASS
+Replay X1,LAB FactFreightMonth freight,75.00,75.00,PASS
+Replay X1,LAB FactFreightMonth items,3,3,PASS
+Replay X1,Real data: source delivered items = FactSales rows,109880,109880,PASS
+Replay X1,Real data: source sales = FactSales sales,13181027.13,13181027.13,PASS
+Replay X1,Real data: source freight = FactSales freight,2196782.78,2196782.78,PASS
+Replay X1,Real data: FactFreightMonth freight = FactSales freight,2196782.78,2196782.78,PASS
+Replay X1,Real data: FactFreightMonth items = FactSales rows,109880,109880,PASS
+Replay X1,Duplicate source pairs in FactSales,0,0,PASS
+Replay X1,Orphan fact rows,0,0,PASS
+Replay X1,Fact rows using an unknown member,0,0,PASS
+Replay X1,Sellers without exactly one current row,0,0,PASS
+Replay X1,Overlapping seller periods,0,0,PASS
+Replay X1,Facts linked to a seller version not valid at purchase,0,0,PASS
+Replay X1,Categories where star and snowflake disagree,0,0,PASS
+Replay X1,November 2017 LAB freight (30 + 15),45.00,45.00,PASS
+Replay X1,November 2017 LAB sales unchanged,300.00,300.00,PASS
+Replay X1,November 2017 LAB items unchanged,1,1,PASS

@@ -1,0 +1,77 @@
+Changed database context to 'OlistDW_Project'.
+===== B1 initial load =====
+Moment|SellerKey|SellerID|City|State|OriginalSellerState|ValidFrom|ValidTo|IsCurrent
+------|---------|--------|----|-----|-------------------|---------|-------|---------
+Before B2|1785|LAB_SELLER_01|sao paulo|SP|SP|2017-01-01 00:00:00|9999-12-31 00:00:00|1
+Moment|ProductKey|ProductID|CategoryCode|CategoryLabelEN
+------|----------|---------|------------|---------------
+Before B2|17274|LAB_PRODUCT_01|lab_training|Traning
+===== B2 first attempt fails on purpose and must leave nothing behind =====
+Expected error: Simulated failure before commit.
+===== B2 retry =====
+Moment|SellerKey|SellerID|City|State|OriginalSellerState|ValidFrom|ValidTo|IsCurrent
+------|---------|--------|----|-----|-------------------|---------|-------|---------
+After B2|1785|LAB_SELLER_01|sao paulo|SP|SP|2017-01-01 00:00:00|2018-01-01 00:00:00|0
+After B2|2726|LAB_SELLER_01|rio de janeiro|RJ|SP|2018-01-01 00:00:00|9999-12-31 00:00:00|1
+Moment|ProductKey|ProductID|CategoryCode|CategoryLabelEN
+------|----------|---------|------------|---------------
+After B2|17274|LAB_PRODUCT_01|lab_training|Training
+After B2|39984|LAB_PRODUCT_02|lab_training|Training
+BatchID|Entity|BusinessKey|Attribute|SCDType|OldValue|NewValue|ActionTaken
+-------|------|-----------|---------|-------|--------|--------|-----------
+B2|Category|lab_training|CategoryLabelEN|1|Traning|Training|Overwritten in place
+B2|Seller|LAB_SELLER_01|OriginalSellerState|0|SP|RJ|Ignored, original value kept
+B2|Seller|LAB_SELLER_01|City/State|2|sao paulo/SP|rio de janeiro/RJ|Old version expired, new version added
+===== B3: late order + correction of an old order =====
+OrderID|PurchaseTimestamp|ItemSalesAmount|FreightAmount|SellerKey|SellerStateAtPurchase|InsertedBatchID|LastChangedBatchID
+-------|-----------------|---------------|-------------|---------|---------------------|---------------|------------------
+LAB_ORDER_01|2017-06-10 10:00:00|110.00|10.00|1785|SP|B1|B3
+LAB_ORDER_02|2018-02-10 10:00:00|200.00|20.00|2726|RJ|B2|B2
+LAB_ORDER_03|2017-11-10 10:00:00|300.00|30.00|1785|SP|B3|B3
+===== Replay B3: (1) normal call is a no-op, (2) forced call really processes the batch again =====
+RunID|BatchID|AttemptNo|Status|FactInserted|FactUpdated|RowsRejected|Message
+-----|-------|---------|------|------------|-----------|------------|-------
+1|B1|1|Succeeded|49557|0|0|NULL
+2|B2|1|Failed|0|0|NULL|Simulated failure before commit.
+3|B2|2|Succeeded|46220|0|0|NULL
+4|B3|1|Succeeded|14106|1|0|NULL
+5|B3|2|Skipped|0|0|0|Already processed: safe no-op
+6|B3|3|Succeeded|0|0|0|Forced replay
+RunID|StepName|RowsRead|RowsInserted|RowsUpdated|RowsRejected|Note
+-----|--------|--------|------------|-----------|------------|----
+1|Validate staging|252771|NULL|NULL|0|All staged record types
+1|DimCustomer|45102|43714|0|NULL|NULL
+1|DimDeliveryLocation|45102|3408|0|NULL|NULL
+1|DimProduct (Type 1 label)|17274|17274|0|NULL|NULL
+1|Snowflake category|NULL|73|0|NULL|NULL
+1|DimSeller (Type 0/2)|1785|1785|0|NULL|Updated = expired versions
+1|FactSales|49557|49557|0|NULL|Accepted items of orders that are not delivered (excluded): 1308
+1|FactFreightMonth (Track I)|43568|43568|0|NULL|Read = affected partitions, Updated = old partitions replaced
+1|Reconcile|NULL|NULL|NULL|NULL|Staging = FactSales = FactFreightMonth
+3|Validate staging|231376|NULL|NULL|0|All staged record types
+3|DimCustomer|41188|39719|0|NULL|NULL
+3|DimDeliveryLocation|41188|740|0|NULL|NULL
+3|DimProduct (Type 1 label)|15967|11355|1|NULL|NULL
+3|Snowflake category|NULL|1|1|NULL|NULL
+3|DimSeller (Type 0/2)|2015|940|1|NULL|Updated = expired versions
+3|FactSales|46220|46220|0|NULL|Accepted items of orders that are not delivered (excluded): 856
+3|FactFreightMonth (Track I)|39683|39683|0|NULL|Read = affected partitions, Updated = old partitions replaced
+3|Reconcile|NULL|NULL|NULL|NULL|Staging = FactSales = FactFreightMonth
+4|Validate staging|75084|NULL|NULL|0|All staged record types
+4|DimCustomer|12805|12342|0|NULL|NULL
+4|DimDeliveryLocation|12805|159|0|NULL|NULL
+4|DimProduct (Type 1 label)|7474|4160|0|NULL|NULL
+4|Snowflake category|NULL|0|0|NULL|NULL
+4|DimSeller (Type 0/2)|1628|345|0|NULL|Updated = expired versions
+4|FactSales|14107|14106|1|NULL|Accepted items of orders that are not delivered (excluded): 235
+4|FactFreightMonth (Track I)|12452|12452|1|NULL|Read = affected partitions, Updated = old partitions replaced
+4|Reconcile|NULL|NULL|NULL|NULL|Staging = FactSales = FactFreightMonth
+6|Validate staging|75084|NULL|NULL|0|All staged record types
+6|DimCustomer|12805|0|0|NULL|NULL
+6|DimDeliveryLocation|12805|0|0|NULL|NULL
+6|DimProduct (Type 1 label)|7474|0|0|NULL|NULL
+6|Snowflake category|NULL|0|0|NULL|NULL
+6|DimSeller (Type 0/2)|1628|0|0|NULL|Updated = expired versions
+6|FactSales|14107|0|0|NULL|Accepted items of orders that are not delivered (excluded): 235
+6|FactFreightMonth (Track I)|12452|12452|12452|NULL|Read = affected partitions, Updated = old partitions replaced
+6|Reconcile|NULL|NULL|NULL|NULL|Staging = FactSales = FactFreightMonth
